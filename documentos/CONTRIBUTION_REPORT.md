@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 30/11/2026 06:35
+**Última atualização:** 07/12/2026 06:36
 
 ---
 
@@ -15,11 +15,13 @@
 | Juli                              |         3 |       417 |        63 |          5 |              0 |               0 |
 | Nirvana Oliveira                  |        20 |      2344 |       334 |         22 |              1 |               0 |
 | Tamires Lima                      |        30 |       566 |       274 |         34 |             25 |               3 |
-| github-actions[bot]               |        86 |       565 |       488 |          3 |             85 |               1 |
+| github-actions[bot]               |        87 |       569 |       490 |          3 |             86 |               1 |
 | github-classroom[bot]             |         1 |       774 |         0 |         19 |              1 |               3 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
+
+**2026-11-23**: github-actions[bot]: 1
 
 **2026-11-16**: github-actions[bot]: 1
 
@@ -48,8 +50,6 @@
 **2026-08-24**: github-actions[bot]: 1
 
 **2026-08-17**: github-actions[bot]: 1
-
-**2026-06-15**: Nirvana Oliveira: 2
 
 
 
